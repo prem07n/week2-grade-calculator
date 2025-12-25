@@ -1,0 +1,19 @@
+==================================================
+      STUDENT GRADE CALCULATOR
+==================================================
+
+Enter number of students: 2
+
+=== STUDENT 1 ===
+Student name: Prem
+Enter marks (0-100):
+Math: 85
+Science: 92
+English: 88
+
+=== STUDENT 2 ===
+Student name: Anshu
+Enter marks (0-100):
+Math: 78
+Science: 81
+English: 85

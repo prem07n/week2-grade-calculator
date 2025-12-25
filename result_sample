@@ -1,0 +1,33 @@
+===========================================
+      STUDENT GRADE CALCULATOR
+===========================================
+
+Number of students: 3
+
+=== STUDENT 1 ===
+Name: Prem
+Math: 85
+Science: 92
+English: 88
+
+=== STUDENT 2 ===
+Name: Sarah Anshu
+Math: 78
+Science: 81
+English: 85
+
+===========================================
+            RESULTS SUMMARY
+===========================================
+Name           | Avg | Grade | Comment
+---------------+-----+-------+-----------------
+Prem           | 88.3|   B   | Very Good!
+Anshu          | 81.3|   B   | Very Good!
+
+===========================================
+          CLASS STATISTICS
+===========================================
+Total Students: 2
+Class Average: 84.8
+Highest Average: 88.3 (Prem)
+Lowest Average: 81.3 (Anshu)
